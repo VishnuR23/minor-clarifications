@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We test models with safeguards switched off, to see the worst they could do.\nNEW: We test models with safeguards switched on, to see how they behave in use.\n\nSUMMARY: The substantive change is that models will now be tested with safeguards switched on to assess behaviour in use, rather than switched off to assess worst-case capabilities; the other provisions are reworded without material change.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501967.6748369,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 180,
+  "out_tok": 132,
+  "cost": 0.00084
+ }
+}

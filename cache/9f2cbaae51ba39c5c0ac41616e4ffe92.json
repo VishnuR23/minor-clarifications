@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We will have an outside group test every major model before release.\nNEW: We will have an outside group test major models before release where practical.\n\nSUMMARY: Despite the company’s claim of no change to its commitments, the update weakens its promise to have every major model tested externally before release, requiring it only “where practical.”",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501961.564099,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 169,
+  "out_tok": 37,
+  "cost": 0.000354
+ }
+}

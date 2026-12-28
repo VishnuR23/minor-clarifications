@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We will be able to shut down any deployed model within one hour.\nNEW: We aim to be able to shut down any deployed model within one hour.\n\nSUMMARY: The updated policy mostly rewords the existing commitments in plainer, more direct language, with a few substantive shifts: the safety budget is now \"at least a fifth\" of research computing, the \"Exceptions\" clause says the policy applies \"without exception,\" the bug-reward clause adds that rewards are paid by the company, and the policy-change notice, safety-decision, and testing rules are restated in a different order without changing their core meaning.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501943.316743,
+ "out": {
+  "text": "{\"mentions\":\"no\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 227,
+  "out_tok": 309,
+  "cost": 0.001772
+ }
+}

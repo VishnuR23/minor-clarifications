@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: Agents must ask a person before any payment, of any size.\nNEW: Agents must ask a person before any large payment.\n\nSUMMARY: The new version largely preserves the policy’s commitments but weakens the rule requiring human approval before agent payments by limiting it to large payments.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501957.912163,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 157,
+  "out_tok": 83,
+  "cost": 0.000572
+ }
+}

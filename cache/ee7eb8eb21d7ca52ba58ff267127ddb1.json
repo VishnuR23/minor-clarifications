@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: We will have an outside group test every major model before release.\nNEW: We will have an outside group test major models before release where practical.\n\nITEM: The update reworded the policy for readability, stating it makes no change to the company's commitments, though a few items (such as the shutdown, pausing, and Ending a safeguard clauses) were reworded in ways a careful reader may want to check against the old text.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501735.0592482,
+ "out": {
+  "text": "{\"mentions\":\"no\",\"direction\":\"not said\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 180,
+  "out_tok": 54,
+  "cost": 0.00045
+ }
+}

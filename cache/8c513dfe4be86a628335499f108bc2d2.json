@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: If a model crosses a danger threshold, we will pause its development until safeguards are in place.\nNEW: If a model crosses a danger threshold, we will consider pausing its development until safeguards are in place.\n\nSUMMARY: The only substantive change is to item 44, which weakens the firm commitment to pause development of a model that crosses a danger threshold until safeguards are in place to merely \"consider\" pausing it, while the other edits are just rewording.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501948.446301,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 198,
+  "out_tok": 17,
+  "cost": 0.000283
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We set risk thresholds before training starts and do not change them until the model is released.\nNEW: We set risk thresholds before release and may adjust them in the light of test results.\n\nSUMMARY: The only substantive change is a weakening of the risk threshold rule (item 12): thresholds were previously fixed before training and unchangeable until release, but now need only be set before release and may be adjusted in light of test results, while everything else is essentially rewording.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501949.921275,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 199,
+  "out_tok": 17,
+  "cost": 0.000284
+ }
+}

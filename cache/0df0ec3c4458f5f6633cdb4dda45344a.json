@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: We will announce any change to this policy 30 days before it takes effect.\nNEW: We will announce any change to this policy 90 days before it takes effect.\n\nITEM: The company has extended the notice period for changes to its safety policy from 30 to 90 days. The rest of the update appears to reword existing commitments without changing their substance.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501745.174617,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"direction\":\"stronger\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 165,
+  "out_tok": 35,
+  "cost": 0.00034
+ }
+}

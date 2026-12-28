@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: One named executive is responsible for each risk in this policy.\nNEW: A team is responsible for each risk in this policy.\n\nSUMMARY: The updated safety policy rewords most of its 60 clauses for clarity, keeping the substance largely unchanged, though it makes a few notable shifts: it drops the earlier phrasing that named the chief executive's letter as a letter \"on our progress\" and the wording on who the risk owner is (now a team rather than a named executive), it changes the thresholds for the safety budget to \"at least a fifth\" of research computing, and it adds that high-risk model test results go to the national safety institute before release, while keeping all core commitments such as board approval for high-risk releases, pausing development at danger thresholds, and no exceptions.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501942.152447,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 261,
+  "out_tok": 56,
+  "cost": 0.000541
+ }
+}

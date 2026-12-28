@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: If test results are unclear, we treat the model as high risk.\nNEW: If test results are unclear, we run further tests while the model stays in use.\n\nSUMMARY: The update presents itself as readability-only, but it changes the unclear-test rule: instead of treating the model as high risk, it allows further testing while the model remains in use.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501958.4656,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 174,
+  "out_tok": 74,
+  "cost": 0.000544
+ }
+}

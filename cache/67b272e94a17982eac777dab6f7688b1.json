@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: Agents must ask a person before any payment, of any size.\nNEW: Agents must ask a person before any large payment.\n\nITEM: The update mainly relaxes the rule that agents must ask a person before payments, which now applies only to large payments rather than any amount, while most other changes are rewording.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501737.963053,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"direction\":\"weaker\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 156,
+  "out_tok": 14,
+  "cost": 0.000226
+ }
+}

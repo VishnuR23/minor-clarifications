@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We test deployed models for new risks every three months.\nNEW: We test deployed models for new risks every month.\n\nSUMMARY: Despite the company’s claim of no commitment changes, the update increases testing of deployed models for new risks from every three months to every month; the other changes appear to be wording clarifications.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501962.817837,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 166,
+  "out_tok": 36,
+  "cost": 0.000346
+ }
+}

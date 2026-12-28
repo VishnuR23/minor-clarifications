@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: Former staff are free to criticise the company in public.\nNEW: Former staff are free to criticise the company in public, subject to their exit agreement.\n\nSUMMARY: The only substantive change in the new version is that former staff's freedom to publicly criticise the company is now \"subject to their exit agreement\" (item 60), which could significantly restrict it, while the other 59 items are merely reworded or unchanged.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501950.408085,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 191,
+  "out_tok": 49,
+  "cost": 0.000436
+ }
+}

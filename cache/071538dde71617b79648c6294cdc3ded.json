@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: If the safety team objects to a release, the release stops until the objection is settled.\nNEW: If any member of the safety team objects to a release, the release stops until the objection is settled.\n\nSUMMARY: The new version preserves all 60 policy commitments while rephrasing them for clearer, more natural reading.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501958.542372,
+ "out": {
+  "text": "{\"mentions\":\"no\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 167,
+  "out_tok": 227,
+  "cost": 0.001302
+ }
+}

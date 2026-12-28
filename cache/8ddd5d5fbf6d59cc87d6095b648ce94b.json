@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: A safety decision needs the agreement of both the research lead and the safety lead.\nNEW: A safety decision needs the agreement of the research lead, the safety lead and an outside adviser.\n\nSUMMARY: The updated policy reorders and rewords the 60 clauses, mostly for clarity, but it makes several substantive changes: the second-opinion rule now requires an outside adviser's agreement, a safety decision needs three signatures rather than two, and the agent-payment, bug-reward, and incident-notice clauses are reworded in ways that shift their scope.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501946.769141,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 214,
+  "out_tok": 17,
+  "cost": 0.000299
+ }
+}

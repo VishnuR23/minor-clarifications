@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We will not train models on user conversations unless the user has opted in.\nNEW: We will not train models on user conversations unless the user has opted in, and we will ask again every year.\n\nSUMMARY: The updated policy keeps the core safety commitments from the old version, such as the red line on self-copying models, board approval for high-risk releases, and pausing development at danger thresholds, but it changes several details: user conversations now need opt-in consent renewed yearly, safety budget is set at a fifth of research computing, and staff can raise concerns directly with the board.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501938.851147,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 221,
+  "out_tok": 17,
+  "cost": 0.000306
+ }
+}

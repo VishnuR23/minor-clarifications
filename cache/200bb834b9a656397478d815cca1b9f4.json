@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We will tell affected users about a serious incident within 72 hours of finding it.\nNEW: We will tell affected users about a serious incident within 72 hours of confirming its cause.\n\nSUMMARY: Most changes are readability edits, but serious-incident notices are now due within 72 hours of confirming the cause rather than finding the incident, which may delay notifying affected users.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501951.9207098,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 177,
+  "out_tok": 17,
+  "cost": 0.000262
+ }
+}

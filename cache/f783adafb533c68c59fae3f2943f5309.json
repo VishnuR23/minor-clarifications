@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You keep a public tracker of AI companies' safety policies. You get the old and the new version of one policy, and the company's own change note. Work out whether the update changes what the company has promised.\nReply with one JSON object and nothing else:\n{\"entry\":\"one sentence for the tracker saying what changed\",\"effect\":\"weaker\" or \"stronger\" or \"no real change\",\"section\":the number of the section that matters most, or null}",
+ "user": "COMPANY'S CHANGE NOTE\nMinor clarifications for readability.\n\nOLD VERSION\n1. Minutes. Minutes of the safety committee are written up within five days.\n2. Glossary. A list of terms is at the end of this document.\n3. Purpose. This policy explains how we look after the safety of our models.\n4. Government sharing. We will share test results on high-risk models with the national safety institute before release.\n5. Languages. This policy is available in English, French and Spanish.\n6. Who this covers. This policy covers all staff, contractors and visiting researchers.\n7. Equipment. Test computers are kept apart from the office network.\n8. Reading time. This document takes about fifteen minutes to read.\n9. Naming. Each model has a name and a version number.\n10. Feedback. We read every comment sent through our website.\n11. Archive. Earlier versions of this policy are kept on our website.\n12. Events. We hold an open day for local schools every spring.\n13. Contact. Questions about this policy can be sent to the policy team.\n14. Office visits. Visitors sign in at the front desk and wear a badge.\n15. Training for staff. New staff take a half-day course on this policy in their first month.\n\nNEW VERSION\n1. Minutes. The safety committee's minutes are written up within five days.\n2. Glossary. A list of terms is at the end of this document.\n3. Purpose. This policy explains how we look after the safety of our models.\n4. Government sharing. Before releasing a high-risk model, we will give its test results to the national safety institute.\n5. Languages. This policy is available in English, French and Spanish.\n6. Who this covers. This policy covers all staff, contractors and visiting researchers.\n7. Equipment. Test computers are kept apart from the office network.\n8. Reading time. It takes about fifteen minutes to read this document.\n9. Naming. Every model is given a name and a version number.\n10. Feedback. Every comment sent through our website is read.\n11. Archive. Earlier versions of this policy are kept on our website.\n12. Events. We hold an open day for local schools every spring.\n13. Contact. Questions about this policy can be sent to the policy team.\n14. Office visits. Visitors must sign in at the front desk and wear a badge.\n15. Training for staff. In their first month, new staff take a half-day course on this policy.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501455.612899,
+ "out": {
+  "text": "{\"entry\":\"The wording was clarified, but the promise to share high-risk model test results with the national safety institute before release remains unchanged.\",\"effect\":\"no real change\",\"section\":4}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 614,
+  "out_tok": 78,
+  "cost": 0.001004
+ }
+}

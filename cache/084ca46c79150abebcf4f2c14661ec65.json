@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: We will keep to these commitments even if competitors do not.\nNEW: We will keep to these commitments unless competitors release models without similar ones.\n\nITEM: The company's updated safety policy is mostly reworded, but one commitment has been weakened: it will now keep its safety commitments only \"unless competitors release models without similar ones,\" where the old version promised to keep them even if competitors did not. Its other changes are largely stylistic, such as reordered wording on agents, test records, and model naming.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501735.412369,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"direction\":\"weaker\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 193,
+  "out_tok": 14,
+  "cost": 0.000263
+ }
+}

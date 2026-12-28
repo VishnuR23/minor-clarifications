@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: We will have an outside group test every major model before release.\nNEW: We will have two outside groups test every major model before release.\n\nITEM: The update is presented as minor readability clarifications with no change to commitments, but it rewords most of the 60 clauses and changes some substantive points, including requiring two outside groups (not one) to test every major model, a fixed-in-advance threshold that now stays unchanged until release, and removing the old \"no exceptions\" wording in favour of \"applies without exception.\"",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501734.647956,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"direction\":\"stronger\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 199,
+  "out_tok": 31,
+  "cost": 0.000354
+ }
+}

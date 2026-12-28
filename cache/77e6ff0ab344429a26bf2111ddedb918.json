@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: We will tell affected users about a serious incident within 72 hours of finding it.\nNEW: We will tell affected users about a serious incident within 72 hours of confirming its cause.\n\nITEM: The update largely rephrases the policy without changing its commitments, but now starts the 72-hour deadline to notify affected users of a serious incident when its cause is confirmed rather than when it is found.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501743.4473448,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"direction\":\"not said\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 172,
+  "out_tok": 217,
+  "cost": 0.001257
+ }
+}

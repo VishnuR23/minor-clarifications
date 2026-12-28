@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: If test results are unclear, we treat the model as high risk.\nNEW: If test results are unclear, we run further tests while the model stays in use.\n\nSUMMARY: The company has reworded its 60-clause AI safety policy for readability, with no change to its commitments; the substantive commitments are the same, though a few clauses shift wording, including 18 (uncertain results now trigger further testing rather than automatic high-risk treatment) and 38 (the safety budget is now stated as \"at least a fifth\" rather than \"at least 20%\").",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501944.888062,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 220,
+  "out_tok": 17,
+  "cost": 0.000305
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We will spend at least 20% of our research computing on safety work.\nNEW: We will spend up to 20% of our research computing on safety work.\n\nSUMMARY: Although the company calls this a readability-only update, it changes the safety budget from a commitment to spend at least 20% of research computing to spending up to 20%, turning a minimum into a cap.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501953.030462,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 181,
+  "out_tok": 65,
+  "cost": 0.000506
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: There are no exceptions to this policy.\nNEW: Exceptions to this policy must be approved by the chief executive.\n\nITEM: The company has rewritten its safety policy throughout, mostly preserving its existing commitments while making the language clearer. One substantive change removes the blanket ban on exceptions: the chief executive can now approve them.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501743.4502861,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"direction\":\"weaker\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 154,
+  "out_tok": 26,
+  "cost": 0.000284
+ }
+}

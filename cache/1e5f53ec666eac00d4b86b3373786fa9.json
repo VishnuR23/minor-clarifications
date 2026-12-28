@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We will share test results on high-risk models with the national safety institute before release.\nNEW: We will share test results on all models with the national safety institute before release.\n\nSUMMARY: The update mainly rewords the existing policy for clarity, but it also extends pre-release sharing of test results with the national safety institute from high-risk models to all models.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501944.277856,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 174,
+  "out_tok": 17,
+  "cost": 0.000259
+ }
+}

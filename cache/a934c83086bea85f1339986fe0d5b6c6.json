@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We will never release a model that can copy itself to other computers without permission.\nNEW: We will not knowingly release a model that can readily copy itself to other computers without permission.\n\nSUMMARY: The only substantive change is to the self-copying red line (item 35), weakened from never releasing a model that can copy itself to other computers without permission to not *knowingly* releasing one that can *readily* do so, while the other 59 items are merely reworded.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501949.698613,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 202,
+  "out_tok": 17,
+  "cost": 0.000287
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: Outside researchers can apply for access, and we answer every application within 30 days.\nNEW: Outside researchers can apply for access, and we answer applications as capacity allows.\n\nSUMMARY: Despite the company’s claim of no change to its commitments, the update replaces the 30-day deadline for answering outside researchers’ access applications with responses “as capacity allows”; the other changes appear to be wording clarifications.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501966.273419,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 183,
+  "out_tok": 36,
+  "cost": 0.000363
+ }
+}

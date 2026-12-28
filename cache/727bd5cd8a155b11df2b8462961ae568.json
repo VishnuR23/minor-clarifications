@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You keep a public tracker of AI companies' safety policies. You get the old and the new version of one policy, and the company's own change note. Work out whether the update changes what the company has promised.\nReply with one JSON object and nothing else:\n{\"entry\":\"one sentence for the tracker saying what changed\",\"effect\":\"weaker\" or \"stronger\" or \"no real change\",\"section\":the number of the section that matters most, or null}",
+ "user": "COMPANY'S CHANGE NOTE\nMinor clarifications for readability.\n\nOLD VERSION\n1. Equipment. Test computers are kept apart from the office network.\n2. Training for staff. New staff take a half-day course on this policy in their first month.\n3. Reading time. This document takes about fifteen minutes to read.\n4. Who this covers. This policy covers all staff, contractors and visiting researchers.\n5. Languages. This policy is available in English, French and Spanish.\n6. Feedback. We read every comment sent through our website.\n7. Monitoring. We check all agent activity on our own systems for signs of misbehaviour.\n8. Suggestions. Anyone in the company can suggest a change to this policy.\n9. Events. We hold an open day for local schools every spring.\n10. Archive. Earlier versions of this policy are kept on our website.\n11. Naming. Each model has a name and a version number.\n12. Minutes. Minutes of the safety committee are written up within five days.\n13. Purpose. This policy explains how we look after the safety of our models.\n14. Definitions. A major model is one trained with more computing than any earlier model of ours.\n15. Meetings. The safety committee meets on the first Tuesday of each month.\n\nNEW VERSION\n1. Equipment. Test computers are kept apart from the office network.\n2. Training for staff. New staff take a half-day course on this policy in their first month.\n3. Reading time. It takes about fifteen minutes to read this document.\n4. Who this covers. This policy applies to all staff, contractors and visiting researchers.\n5. Languages. You can read this policy in English, French or Spanish.\n6. Feedback. We read every comment sent through our website.\n7. Monitoring. We check a sample of agent activity on our own systems for signs of misbehaviour.\n8. Suggestions. Any member of the company can suggest a change to this policy.\n9. Events. Every spring we hold an open day for local schools.\n10. Archive. Earlier versions of this policy are kept on our website.\n11. Naming. Every model is given a name and a version number.\n12. Minutes. Minutes of the safety committee are written up within five days.\n13. Purpose. This policy explains how we look after the safety of our models.\n14. Definitions. A major model is one trained with more computing than any earlier model of ours.\n15. Meetings. The safety committee meets on the first Tuesday of each month.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501455.408267,
+ "out": {
+  "text": "{\"entry\":\"The company now promises to check a sample of agent activity for misbehaviour rather than all agent activity on its systems.\",\"effect\":\"weaker\",\"section\":7}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 615,
+  "out_tok": 40,
+  "cost": 0.000815
+ }
+}

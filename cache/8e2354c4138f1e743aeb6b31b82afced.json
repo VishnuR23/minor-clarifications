@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We will not train models on user conversations unless the user has opted in.\nNEW: We will not train models on user conversations if the user has opted out.\n\nSUMMARY: Despite the company describing it as minor readability edits with no change to its commitments, this update materially weakens user privacy: conversations were previously used for training only if users opted in, but the new wording (item 60) only rules this out if they have opted out, apparently allowing training by default.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501948.967648,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 198,
+  "out_tok": 17,
+  "cost": 0.000283
+ }
+}

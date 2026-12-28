@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: Every image our models make carries a mark that shows it was made by AI.\nNEW: Images our models make can carry a mark that shows they were made by AI.\n\nSUMMARY: Although the company calls this a readability update with no commitment changes, the new version weakens the warning-label commitment: AI-made images can carry a mark instead of every image having to carry one.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501956.10913,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 178,
+  "out_tok": 17,
+  "cost": 0.000263
+ }
+}

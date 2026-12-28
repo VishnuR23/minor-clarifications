@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We will never release a model that can copy itself to other computers without permission.\nNEW: We will not knowingly release a model that can readily copy itself to other computers without permission.\n\nSUMMARY: The updated policy rewords 60 provisions for readability, claiming no change to commitments, though several wordings shift in meaning: for example, red line 35 now says \"knowingly\" and \"readily,\" and the pause commitment in item 36 adds that the model stays paused until safeguards are in place.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501944.595446,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 204,
+  "out_tok": 41,
+  "cost": 0.000409
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: We will keep to these commitments even if competitors do not.\nNEW: We will keep to these commitments even if competitors do not, and will say so publicly each year.\n\nITEM: The update adds a new commitment: the company will now say publicly each year whether it kept its promises when competitors did not. It also drops the explicit word \"only\" from the rule on copying model weights, so the new wording no longer states that named staff are the only people allowed to copy them, despite the company's note that there is \"no change to our commitments.\"",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501735.99117,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"direction\":\"stronger\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 203,
+  "out_tok": 44,
+  "cost": 0.000423
+ }
+}

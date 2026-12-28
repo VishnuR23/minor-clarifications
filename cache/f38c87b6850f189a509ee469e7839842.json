@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: Only named staff with a second person present may copy model weights.\nNEW: Only named staff with two other people present may copy model weights.\n\nSUMMARY: The update largely rephrases the policy without changing its commitments, but now requires two other people to be present when named staff copy model weights.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501952.7612329,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 162,
+  "out_tok": 17,
+  "cost": 0.000247
+ }
+}

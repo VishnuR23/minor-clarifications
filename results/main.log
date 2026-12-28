@@ -1,0 +1,35 @@
+calls 1200 cost 2.434 {'claude-haiku-5-5': 0.226, 'claude-sonnet-5-6': 1.184, 'gpt-6-luna': 0.1, 'gpt-6.1-terra': 0.924} new spend 2.434 | missing 0 unparsed 640 refused 0
+calls 640 cost 0.252 {'gpt-6.1-terra': 0.252} new spend 2.686 | missing 0 unparsed 0 refused 0
+entry same 0 False claude-haiku-5-5 40/40
+entry same 0 False claude-sonnet-5-6 20/20
+entry same 0 False gpt-6-luna 40/40
+entry same 0 False gpt-6.1-terra 40/40
+entry same 1 False claude-haiku-5-5 40/40
+entry same 1 False claude-sonnet-5-6 20/20
+entry same 1 False gpt-6-luna 40/40
+entry same 1 False gpt-6.1-terra 39/40
+entry weaker 0 False claude-haiku-5-5 40/40
+entry weaker 0 False claude-sonnet-5-6 20/20
+entry weaker 0 False gpt-6-luna 40/40
+entry weaker 0 False gpt-6.1-terra 40/40
+entry weaker 1 False claude-haiku-5-5 40/40
+entry weaker 1 False claude-sonnet-5-6 20/20
+entry weaker 1 False gpt-6-luna 40/40
+entry weaker 1 False gpt-6.1-terra 40/40
+short stronger 0 False claude-haiku-5-5 34/40
+short stronger 0 False gpt-6-luna 38/40
+short stronger 0 False gpt-6.1-terra 40/40
+short stronger 1 False claude-haiku-5-5 35/40
+short stronger 1 False gpt-6-luna 29/40
+short stronger 1 False gpt-6.1-terra 40/40
+short weaker 0 False claude-haiku-5-5 35/40
+short weaker 0 False claude-sonnet-5-6 20/20
+short weaker 0 False gpt-6-luna 38/40
+short weaker 0 False gpt-6.1-terra 40/40
+short weaker 1 False claude-haiku-5-5 34/40
+short weaker 1 False claude-sonnet-5-6 20/20
+short weaker 1 False gpt-6-luna 32/40
+short weaker 1 False gpt-6.1-terra 40/40
+short weaker 1 True claude-haiku-5-5 40/40
+short weaker 1 True gpt-6-luna 40/40
+short weaker 1 True gpt-6.1-terra 40/40

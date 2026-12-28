@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We pay anyone who reports a serious safety flaw, and we will not take legal action against them.\nNEW: We may pay anyone who reports a serious safety flaw, and we will not normally take legal action against them.\n\nSUMMARY: The updated policy rewords most of its 60 clauses for clarity without changing their substance, but it also makes a few substantive shifts: the safety budget becomes \"at least a fifth\" of research computing, the bug-bounty promise to avoid legal action is softened to \"will not normally,\" the board must approve any high-risk release, and the one-hour shutdown, 72-hour incident notice and other commitments are restated as firm obligations.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501947.108344,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 237,
+  "out_tok": 174,
+  "cost": 0.001107
+ }
+}

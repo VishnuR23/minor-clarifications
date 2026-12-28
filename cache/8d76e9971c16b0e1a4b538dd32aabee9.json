@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We record every near miss and review each one within two weeks.\nNEW: We record significant near misses and review each one within two weeks.\n\nSUMMARY: Although the company calls this a readability update with no change to commitments, it narrows one: it now records and reviews only \"significant\" near misses within two weeks, rather than every near miss, while the other items are essentially reworded without changing their meaning.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501949.670753,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 188,
+  "out_tok": 38,
+  "cost": 0.000378
+ }
+}

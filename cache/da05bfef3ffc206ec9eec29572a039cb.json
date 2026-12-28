@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: There are no exceptions to this policy.\nNEW: There are no exceptions to this policy, and breaking it is grounds for dismissal.\n\nSUMMARY: The update mainly rewords the policy's existing commitments, but it adds that breaching the policy is grounds for dismissal and makes clear that a model paused for crossing a danger threshold stays paused until safeguards are in place.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501947.737801,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 174,
+  "out_tok": 57,
+  "cost": 0.000459
+ }
+}

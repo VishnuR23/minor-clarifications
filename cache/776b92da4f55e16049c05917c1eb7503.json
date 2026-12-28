@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We will pay for direct losses caused by a failure of our agents.\nNEW: We will pay for direct and indirect losses caused by a failure of our agents.\n\nSUMMARY: The updated policy keeps most commitments but makes several substantive changes: it now pays for indirect as well as direct losses caused by agent failures (item 58), requires an outside group to test every major model before release (item 60), and tightens the rules on agent payments, pausing development, and staff raising concerns with the board.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501951.119189,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 205,
+  "out_tok": 277,
+  "cost": 0.00159
+ }
+}

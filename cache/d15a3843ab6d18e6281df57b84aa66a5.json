@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: We set risk thresholds before training starts and do not change them until the model is released.\nNEW: We set risk thresholds before release and may adjust them in the light of test results.\n\nITEM: Despite being described as minor clarifications with no change to commitments, the update materially weakens one: risk thresholds were previously set before training and fixed until release, but now need only be set before release and may be adjusted in light of test results (item 12), while the other items are essentially rewording.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501739.78058,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"direction\":\"weaker\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 195,
+  "out_tok": 14,
+  "cost": 0.000265
+ }
+}

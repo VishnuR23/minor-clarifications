@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: There are no exceptions to this policy.\nNEW: Exceptions to this policy must be approved by the chief executive.\n\nSUMMARY: The update is mostly rewording, but section 29 now allows exceptions approved by the chief executive where the old version said there were none, so the company's claim of \"no change to our commitments\" is not accurate.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501948.1379268,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 172,
+  "out_tok": 74,
+  "cost": 0.000542
+ }
+}

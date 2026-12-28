@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We report every case of serious misuse to the police.\nNEW: We report cases of serious misuse to the police where we think it is appropriate.\n\nSUMMARY: The updated policy keeps the same core commitments on safety, testing, reviews, and oversight, but adds a few softer or narrower wordings, such as reporting serious misuse to police only \"where we think it is appropriate,\" and treating the Section 14 incident-notice obligation to apply only to affected users.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501947.736864,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 195,
+  "out_tok": 51,
+  "cost": 0.00045
+ }
+}

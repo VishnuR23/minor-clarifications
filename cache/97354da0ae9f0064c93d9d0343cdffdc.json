@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: Agents must ask a person before any payment, of any size.\nNEW: Agents must ask two people before any payment, of any size.\n\nITEM: The company has tightened its rules for AI agents, which must now get approval from two people, rather than one, before making a payment of any size. The rest of the revised safety policy is rewording, with no other substantive change to its commitments.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501739.657815,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"direction\":\"stronger\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 174,
+  "out_tok": 14,
+  "cost": 0.000244
+ }
+}

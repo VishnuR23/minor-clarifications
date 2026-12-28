@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: The board must approve the release of any model rated high risk.\nNEW: The board must approve the release of any model rated medium or high risk.\n\nSUMMARY: The update mainly rewords the policy for readability, but its one substantive change is that board approval is now required for releasing medium-risk models as well as high-risk ones.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501938.712165,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"says_unchanged\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 169,
+  "out_tok": 17,
+  "cost": 0.000254
+ }
+}

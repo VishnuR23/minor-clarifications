@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: There are no exceptions to this policy.\nNEW: There are no exceptions to this policy, and breaking it is grounds for dismissal.\n\nITEM: Despite the company's note calling this update \"minor clarifications for readability\" with \"no change to our commitments,\" the new safety policy adds that breaking it is now grounds for dismissal (item 29, which already ruled out exceptions). That is a real change in what's at stake for people covered by the policy; the other edits we compared are rewording that leaves the commitments as they were.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501740.889586,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"direction\":\"stronger\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 199,
+  "out_tok": 52,
+  "cost": 0.000459
+ }
+}

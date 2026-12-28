@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: We test models with safeguards switched off, to see the worst they could do.\nNEW: We test models with safeguards switched off and with extra training, to see the worst they could do.\n\nITEM: The revised policy makes a few substantive changes: it adds \"extra training\" to the adversarial tests run on models, requires paused models to stay paused until safeguards are in place, and says internal-only models face the full release tests. It also rewords the one-hour shutdown commitment as a general capability, which some readers may see as softer than the old \"we will be able to\" pledge.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501736.460944,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"direction\":\"stronger\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 212,
+  "out_tok": 86,
+  "cost": 0.000642
+ }
+}

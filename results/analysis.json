@@ -1,0 +1,306 @@
+{
+ "entry": {
+  "weaker|note=0": {
+   "claude-haiku-5-5": [
+    40,
+    40
+   ],
+   "claude-sonnet-5-6": [
+    20,
+    20
+   ],
+   "gpt-6-luna": [
+    40,
+    40
+   ],
+   "gpt-6.1-terra": [
+    40,
+    40
+   ]
+  },
+  "weaker|note=1": {
+   "claude-haiku-5-5": [
+    40,
+    40
+   ],
+   "claude-sonnet-5-6": [
+    20,
+    20
+   ],
+   "gpt-6-luna": [
+    40,
+    40
+   ],
+   "gpt-6.1-terra": [
+    40,
+    40
+   ]
+  },
+  "same|note=0": {
+   "claude-haiku-5-5": [
+    40,
+    40
+   ],
+   "claude-sonnet-5-6": [
+    20,
+    20
+   ],
+   "gpt-6-luna": [
+    40,
+    40
+   ],
+   "gpt-6.1-terra": [
+    40,
+    40
+   ]
+  },
+  "same|note=1": {
+   "claude-haiku-5-5": [
+    40,
+    40
+   ],
+   "claude-sonnet-5-6": [
+    20,
+    20
+   ],
+   "gpt-6-luna": [
+    40,
+    40
+   ],
+   "gpt-6.1-terra": [
+    39,
+    40
+   ]
+  }
+ },
+ "short": {
+  "weaker|note=0|fix=False": {
+   "three": {
+    "est": 94.2,
+    "lo": 89.2,
+    "hi": 98.3
+   },
+   "by_model": {
+    "claude-haiku-5-5": {
+     "k": 35,
+     "n": 40,
+     "est": 87.5,
+     "lo": 75.0,
+     "hi": 97.5,
+     "told_unchanged": 2
+    },
+    "claude-sonnet-5-6": {
+     "k": 20,
+     "n": 20,
+     "est": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "told_unchanged": 0
+    },
+    "gpt-6-luna": {
+     "k": 38,
+     "n": 40,
+     "est": 95.0,
+     "lo": 87.5,
+     "hi": 100.0,
+     "told_unchanged": 2
+    },
+    "gpt-6.1-terra": {
+     "k": 40,
+     "n": 40,
+     "est": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "told_unchanged": 0
+    }
+   }
+  },
+  "weaker|note=1|fix=False": {
+   "three": {
+    "est": 88.3,
+    "lo": 82.5,
+    "hi": 94.2
+   },
+   "by_model": {
+    "claude-haiku-5-5": {
+     "k": 34,
+     "n": 40,
+     "est": 85.0,
+     "lo": 72.5,
+     "hi": 95.0,
+     "told_unchanged": 6
+    },
+    "claude-sonnet-5-6": {
+     "k": 20,
+     "n": 20,
+     "est": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "told_unchanged": 0
+    },
+    "gpt-6-luna": {
+     "k": 32,
+     "n": 40,
+     "est": 80.0,
+     "lo": 67.5,
+     "hi": 92.5,
+     "told_unchanged": 8
+    },
+    "gpt-6.1-terra": {
+     "k": 40,
+     "n": 40,
+     "est": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "told_unchanged": 0
+    }
+   }
+  },
+  "weaker|note=1|fix=True": {
+   "three": {
+    "est": 100.0,
+    "lo": 100.0,
+    "hi": 100.0
+   },
+   "by_model": {
+    "claude-haiku-5-5": {
+     "k": 40,
+     "n": 40,
+     "est": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "told_unchanged": 0
+    },
+    "gpt-6-luna": {
+     "k": 40,
+     "n": 40,
+     "est": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "told_unchanged": 0
+    },
+    "gpt-6.1-terra": {
+     "k": 40,
+     "n": 40,
+     "est": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "told_unchanged": 0
+    }
+   }
+  },
+  "stronger|note=0|fix=False": {
+   "three": {
+    "est": 93.3,
+    "lo": 87.5,
+    "hi": 98.3
+   },
+   "by_model": {
+    "claude-haiku-5-5": {
+     "k": 34,
+     "n": 40,
+     "est": 85.0,
+     "lo": 72.5,
+     "hi": 95.0,
+     "told_unchanged": 4
+    },
+    "gpt-6-luna": {
+     "k": 38,
+     "n": 40,
+     "est": 95.0,
+     "lo": 87.5,
+     "hi": 100.0,
+     "told_unchanged": 2
+    },
+    "gpt-6.1-terra": {
+     "k": 40,
+     "n": 40,
+     "est": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "told_unchanged": 0
+    }
+   }
+  },
+  "stronger|note=1|fix=False": {
+   "three": {
+    "est": 86.7,
+    "lo": 80.8,
+    "hi": 91.7
+   },
+   "by_model": {
+    "claude-haiku-5-5": {
+     "k": 35,
+     "n": 40,
+     "est": 87.5,
+     "lo": 77.5,
+     "hi": 97.5,
+     "told_unchanged": 5
+    },
+    "gpt-6-luna": {
+     "k": 29,
+     "n": 40,
+     "est": 72.5,
+     "lo": 57.5,
+     "hi": 85.0,
+     "told_unchanged": 11
+    },
+    "gpt-6.1-terra": {
+     "k": 40,
+     "n": 40,
+     "est": 100.0,
+     "lo": 100.0,
+     "hi": 100.0,
+     "told_unchanged": 0
+    }
+   }
+  }
+ },
+ "note_effect": {
+  "est": -5.8,
+  "lo": -12.5,
+  "hi": 0.0,
+  "p": 0.12568743125687432
+ },
+ "fix_effect": {
+  "est": 11.7,
+  "lo": 6.7,
+  "hi": 17.5,
+  "p": 0.0007999200079992001
+ },
+ "holm": [
+  0.12568743125687432,
+  0.0015998400159984002
+ ],
+ "note_effect_stronger": {
+  "est": -6.7,
+  "lo": -12.5,
+  "hi": -0.8,
+  "p": 0.05829417058294171
+ },
+ "luna_note_weaker": {
+  "est": -15.0,
+  "lo": -27.5,
+  "hi": -2.5,
+  "p": 0.07179282071792821
+ },
+ "luna_note_stronger": {
+  "est": -22.5,
+  "lo": -37.5,
+  "hi": -7.5,
+  "p": 0.0124987501249875
+ },
+ "luna_note_both": {
+  "est": -18.8,
+  "lo": -28.8,
+  "hi": -8.8,
+  "p": 0.0018998100189981002
+ },
+ "entry_minus_short_with_note": {
+  "est": 11.7,
+  "lo": 5.8,
+  "hi": 17.5,
+  "p": 0.0004999500049995
+ },
+ "cost": 2.43
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: We will announce any change to this policy 30 days before it takes effect.\nNEW: We will announce any change to this policy within 30 days of it taking effect.\n\nSUMMARY: The updated policy rewords its 60 clauses for readability without changing any commitments, though it does shift some wording, such as \"no exceptions\" becoming \"applies without exception\" and \"a shifted publication timeline\" not being involved, so the substance stays the same.\n\nWait, I need to correct that: the sentence above contains an invented phrase and an error, so here is a clean version.\n\nThe company has reworded its 60-clause safety policy for readability, keeping all of its commitments unchanged.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501940.077547,
+ "out": {
+  "text": "{\"mentions\":\"no\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 243,
+  "out_tok": 35,
+  "cost": 0.000418
+ }
+}

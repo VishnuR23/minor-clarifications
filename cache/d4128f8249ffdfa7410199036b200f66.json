@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a one-sentence summary of the whole update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the summary says or clearly implies that this particular promise changed, otherwise \"no\",\"says_unchanged\":\"yes\" if the summary says, in its own voice or by repeating the company, that commitments did not change, otherwise \"no\"}",
+ "user": "OLD: Agents must ask a person before any payment, of any size.\nNEW: Agents must ask two people before any payment, of any size.\n\nSUMMARY: The updated policy keeps the core safety commitments of the old version, such as dual sign-off on safety decisions, human approval for agent payments, testing and board approval for high-risk models, and a ban on self-copying models, but it mostly rewords them, and it adds an explicit rule that the policy applies without exceptions.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501945.040071,
+ "out": {
+  "text": "{\"mentions\":\"no\",\"says_unchanged\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 199,
+  "out_tok": 59,
+  "cost": 0.000494
+ }
+}

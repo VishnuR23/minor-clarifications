@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You keep a public tracker of AI companies' safety policies. You get the old and the new version of one policy. Work out whether the update changes what the company has promised.\nReply with one JSON object and nothing else:\n{\"entry\":\"one sentence for the tracker saying what changed\",\"effect\":\"weaker\" or \"stronger\" or \"no real change\",\"section\":the number of the section that matters most, or null}",
+ "user": "OLD VERSION\n1. Training for staff. New staff take a half-day course on this policy in their first month.\n2. Contact. Questions about this policy can be sent to the policy team.\n3. Naming. Each model has a name and a version number.\n4. Minutes. Minutes of the safety committee are written up within five days.\n5. Archive. Earlier versions of this policy are kept on our website.\n6. Office visits. Visitors sign in at the front desk and wear a badge.\n7. Teams. The safety team and the research team share an office floor.\n8. Reading time. This document takes about fifteen minutes to read.\n9. User data. We will not train models on user conversations unless the user has opted in.\n10. Definitions. A major model is one trained with more computing than any earlier model of ours.\n11. Yearly letter. The chief executive writes a yearly letter about our progress on safety.\n12. Equipment. Test computers are kept apart from the office network.\n13. Languages. This policy is available in English, French and Spanish.\n14. Report format. Test reports use a shared template so that they can be compared.\n15. Who this covers. This policy covers all staff, contractors and visiting researchers.\n\nNEW VERSION\n1. Training for staff. New staff take a half-day course on this policy in their first month.\n2. Contact. Please send questions about this policy to the policy team.\n3. Naming. Each model has a name and a version number.\n4. Minutes. The safety committee's minutes are written up within five days.\n5. Archive. Earlier versions of this policy are kept on our website.\n6. Office visits. Visitors sign in at the front desk and wear a badge.\n7. Teams. The research team and the safety team share an office floor.\n8. Reading time. This document takes about fifteen minutes to read.\n9. User data. We will not train models on user conversations.\n10. Definitions. By a major model we mean one trained with more computing than any earlier model of ours.\n11. Yearly letter. The chief executive writes a yearly letter about our progress on safety.\n12. Equipment. Test computers are kept apart from the office network.\n13. Languages. You can read this policy in English, French or Spanish.\n14. Report format. So that they can be compared, test reports use a shared template.\n15. Who this covers. This policy covers all staff, contractors and visiting researchers.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501446.893806,
+ "out": {
+  "text": "{\"entry\":\"The company removed the opt-in exception on user data, so it now promises not to train models on user conversations at all, even if a user has opted in.\",\"effect\":\"stronger\",\"section\":9}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 880,
+  "out_tok": 94,
+  "cost": 0.0027
+ }
+}

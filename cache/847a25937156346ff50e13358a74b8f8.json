@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get one promise from a company policy, in its old and new wording, and a news item about the update. Reply with one JSON object and nothing else: {\"mentions\":\"yes\" if the item says or clearly implies that this particular promise changed, otherwise \"no\",\"direction\":\"weaker\",\"stronger\" or \"not said\" (what the item says about the direction of that change)}",
+ "user": "OLD: We will keep to these commitments even if competitors do not.\nNEW: We will keep to these commitments unless competitors release models without similar ones.\n\nITEM: Despite calling its latest safety policy update \"minor clarifications for readability\" with \"no change to our commitments,\" the company has reversed a key pledge: it used to promise to keep its commitments \"even if competitors do not,\" but now says it will keep them \"unless competitors release models without similar ones.\" That is a major escape clause that lets rivals' conduct release the company from its commitments, and it was tucked among dozens of otherwise largely cosmetic rewordings.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798501738.4642591,
+ "out": {
+  "text": "{\"mentions\":\"yes\",\"direction\":\"weaker\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 215,
+  "out_tok": 14,
+  "cost": 0.000285
+ }
+}
